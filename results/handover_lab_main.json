@@ -1,0 +1,122 @@
+{
+ "source": "Colab T4, handover_lab.py --set main, 7 chosen videos; AJ (score out of 100) per video",
+ "columns": [
+  "whole video",
+  "online",
+  "chunks, confident handoff",
+  "chunks, original look (before)",
+  "running start",
+  "running start + mixed look",
+  "DINOv2 check only",
+  "running start + DINOv2 check"
+ ],
+ "AJ": [
+  [
+   "davis/car-roundabout",
+   75,
+   [
+    55.7,
+    53.4,
+    38.1,
+    42.9,
+    43.6,
+    39.9,
+    43.0,
+    43.0
+   ]
+  ],
+  [
+   "davis/breakdance",
+   84,
+   [
+    71.7,
+    71.4,
+    69.4,
+    70.0,
+    70.5,
+    69.5,
+    71.6,
+    70.4
+   ]
+  ],
+  [
+   "stacking/0",
+   250,
+   [
+    null,
+    69.5,
+    47.6,
+    61.4,
+    55.2,
+    55.2,
+    58.7,
+    55.9
+   ]
+  ],
+  [
+   "stacking/13",
+   250,
+   [
+    null,
+    50.4,
+    44.0,
+    40.8,
+    41.4,
+    52.3,
+    41.1,
+    43.8
+   ]
+  ],
+  [
+   "robotap/gear1-basket_front_right_rgb_img",
+   134,
+   [
+    76.7,
+    75.5,
+    71.4,
+    69.8,
+    69.8,
+    72.0,
+    70.2,
+    70.3
+   ]
+  ],
+  [
+   "robotap/gear2-basket_front_left_rgb_img",
+   249,
+   [
+    null,
+    77.5,
+    72.0,
+    74.6,
+    74.5,
+    75.6,
+    73.8,
+    73.6
+   ]
+  ],
+  [
+   "robotap/1566945906580783105",
+   1231,
+   [
+    null,
+    58.6,
+    17.6,
+    39.8,
+    37.2,
+    24.7,
+    36.8,
+    34.1
+   ]
+  ]
+ ],
+ "mean_AJ_over_7": {
+  "online": 65.2,
+  "chunks, confident handoff": 51.4,
+  "chunks, original look (before)": 57.0,
+  "running start": 56.0,
+  "running start + mixed look": 55.6,
+  "DINOv2 check only": 56.5,
+  "running start + DINOv2 check": 55.9
+ }
+}

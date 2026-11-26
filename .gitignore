@@ -1,0 +1,8 @@
+*.pdf
+__pycache__/
+*.pyc
+co-tracker/
+ckpt/
+data/
+*.stackdump
+*.log

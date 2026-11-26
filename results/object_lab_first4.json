@@ -1,0 +1,55 @@
+{
+ "source": "Colab T4, object_lab.py (SAM 2.1 small + CoTracker3), first run on DAVIS and RGB-Stacking; AJ per video",
+ "columns": [
+  "online",
+  "online + object check",
+  "online + object check + relative positions",
+  "online + object check + relative + hide",
+  "whole video",
+  "whole video + object check",
+  "whole video + object check + relative positions",
+  "whole video + object check + relative + hide"
+ ],
+ "AJ": {
+  "davis/car-roundabout (75 frames, 15 objects)": [
+   53.4,
+   50.4,
+   50.4,
+   41.2,
+   55.7,
+   51.8,
+   51.8,
+   42.7
+  ],
+  "davis/breakdance (84 frames, 11 objects)": [
+   71.4,
+   71.0,
+   70.6,
+   70.2,
+   71.7,
+   71.4,
+   71.2,
+   70.9
+  ],
+  "stacking/0 (250 frames, 11 objects)": [
+   69.5,
+   69.7,
+   68.1,
+   68.1,
+   null,
+   null,
+   null,
+   null
+  ],
+  "stacking/13 (250 frames, 10 objects)": [
+   50.4,
+   45.3,
+   42.4,
+   42.4,
+   null,
+   null,
+   null,
+   null
+  ]
+ }
+}

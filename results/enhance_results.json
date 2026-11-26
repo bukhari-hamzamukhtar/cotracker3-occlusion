@@ -1,0 +1,71 @@
+{
+ "source": "Colab T4, davis_enhance.py on all 30 TAP-Vid-DAVIS videos (query first); copied from the notebook output, rounded to 2 decimals",
+ "dark_cutoff_grey_level": 77.49,
+ "variants": {
+  "original": {
+   "all": {
+    "average_jaccard": 64.76,
+    "average_pts_within_thresh": 76.85,
+    "occlusion_accuracy": 91.72
+   },
+   "dark quarter": {
+    "average_jaccard": 62.39,
+    "average_pts_within_thresh": 75.7,
+    "occlusion_accuracy": 89.21
+   },
+   "dark videos": 25
+  },
+  "gamma 0.5": {
+   "all": {
+    "average_jaccard": 64.27,
+    "average_pts_within_thresh": 76.55,
+    "occlusion_accuracy": 91.19
+   },
+   "dark quarter": {
+    "average_jaccard": 61.92,
+    "average_pts_within_thresh": 75.42,
+    "occlusion_accuracy": 89.1
+   },
+   "dark videos": 25
+  },
+  "log": {
+   "all": {
+    "average_jaccard": 63.38,
+    "average_pts_within_thresh": 76.19,
+    "occlusion_accuracy": 90.3
+   },
+   "dark quarter": {
+    "average_jaccard": 59.87,
+    "average_pts_within_thresh": 74.88,
+    "occlusion_accuracy": 85.48
+   },
+   "dark videos": 25
+  },
+  "CLAHE": {
+   "all": {
+    "average_jaccard": 64.22,
+    "average_pts_within_thresh": 76.43,
+    "occlusion_accuracy": 91.34
+   },
+   "dark quarter": {
+    "average_jaccard": 61.89,
+    "average_pts_within_thresh": 75.01,
+    "occlusion_accuracy": 88.97
+   },
+   "dark videos": 25
+  },
+  "Fourier high-boost": {
+   "all": {
+    "average_jaccard": 63.77,
+    "average_pts_within_thresh": 76.35,
+    "occlusion_accuracy": 90.83
+   },
+   "dark quarter": {
+    "average_jaccard": 61.04,
+    "average_pts_within_thresh": 74.76,
+    "occlusion_accuracy": 87.89
+   },
+   "dark videos": 25
+  }
+ }
+}

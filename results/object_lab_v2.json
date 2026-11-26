@@ -1,0 +1,194 @@
+{
+ "source": "Colab T4, object_lab.py v2 (strict jump check; one robust shape fit per object and frame; SAM 2 follows only objects with 3+ points); AJ per video",
+ "DAVIS": {
+  "car-roundabout (75 frames, 2 objects with 3+ points)": {
+   "online": 53.4,
+   "online + old object check": 47.1,
+   "online + strict jump check": 53.4,
+   "online + strict + shape (affine)": 46.7,
+   "online + strict + shape (perspective)": 46.7,
+   "whole video": 55.7,
+   "whole video + old object check": 50.4,
+   "whole video + strict jump check": 55.7,
+   "whole video + strict + shape (affine)": 49.6,
+   "whole video + strict + shape (perspective)": 49.6
+  },
+  "breakdance (84 frames, 4 objects with 3+ points)": {
+   "online": 71.4,
+   "online + old object check": 70.8,
+   "online + strict jump check": 71.4,
+   "online + strict + shape (affine)": 70.0,
+   "online + strict + shape (perspective)": 70.0,
+   "whole video": 71.7,
+   "whole video + old object check": 71.5,
+   "whole video + strict jump check": 71.7,
+   "whole video + strict + shape (affine)": 71.6,
+   "whole video + strict + shape (perspective)": 71.6
+  }
+ },
+ "RGB-Stacking": {
+  "0 (250 frames, 4 objects with 3+ points)": {
+   "online": 69.5,
+   "online + old object check": 68.0,
+   "online + strict jump check": 69.5,
+   "online + strict + shape (affine)": 69.5,
+   "online + strict + shape (perspective)": 69.2
+  },
+  "13 (250 frames, 4 objects with 3+ points)": {
+   "online": 50.4,
+   "online + old object check": 42.4,
+   "online + strict jump check": 50.4,
+   "online + strict + shape (affine)": 44.7,
+   "online + strict + shape (perspective)": 48.8
+  }
+ },
+ "changes (online base): moved / flagged as jumped to another object / flagged as off the shape": {
+  "davis car-roundabout": {
+   "strict jump": [
+    0,
+    51,
+    0
+   ],
+   "shape affine": [
+    31,
+    51,
+    31
+   ],
+   "shape perspective": [
+    31,
+    51,
+    31
+   ]
+  },
+  "davis breakdance": {
+   "strict jump": [
+    0,
+    0,
+    0
+   ],
+   "shape affine": [
+    19,
+    0,
+    64
+   ],
+   "shape perspective": [
+    19,
+    0,
+    64
+   ]
+  },
+  "stacking 0": {
+   "strict jump": [
+    0,
+    26,
+    0
+   ],
+   "shape affine": [
+    36,
+    26,
+    160
+   ],
+   "shape perspective": [
+    111,
+    26,
+    268
+   ]
+  },
+  "stacking 13": {
+   "strict jump": [
+    2,
+    480,
+    0
+   ],
+   "shape affine": [
+    608,
+    480,
+    270
+   ],
+   "shape perspective": [
+    500,
+    480,
+    559
+   ]
+  },
+  "robotap gear1": {
+   "strict jump": [
+    0,
+    80,
+    0
+   ],
+   "shape affine": [
+    0,
+    80,
+    34
+   ],
+   "shape perspective": [
+    0,
+    80,
+    43
+   ]
+  },
+  "robotap gear2": {
+   "strict jump": [
+    0,
+    53,
+    0
+   ],
+   "shape affine": [
+    5,
+    53,
+    0
+   ],
+   "shape perspective": [
+    5,
+    53,
+    0
+   ]
+  },
+  "robotap 1566945906580783105": {
+   "strict jump": [
+    0,
+    85,
+    0
+   ],
+   "shape affine": [
+    100,
+    85,
+    530
+   ],
+   "shape perspective": [
+    100,
+    85,
+    530
+   ]
+  }
+ },
+ "RoboTAP": {
+  "gear1-basket_front_right_rgb_img (134 frames, 5 objects)": {
+   "online": 75.5,
+   "online + old object check": 75.5,
+   "online + strict jump check": 75.5,
+   "online + strict + shape (affine)": 75.5,
+   "online + strict + shape (perspective)": 75.5,
+   "whole video": 76.7,
+   "whole video + old object check": 76.7,
+   "whole video + strict jump check": 76.7,
+   "whole video + strict + shape (affine)": 76.7,
+   "whole video + strict + shape (perspective)": 76.7
+  },
+  "gear2-basket_front_left_rgb_img (249 frames, 5 objects)": {
+   "online": 77.5,
+   "online + old object check": 77.0,
+   "online + strict jump check": 77.5,
+   "online + strict + shape (affine)": 77.5,
+   "online + strict + shape (perspective)": 77.5
+  },
+  "1566945906580783105 (first 300 of 1231 frames, 6 objects)": {
+   "online": 71.5,
+   "online + old object check": 65.7,
+   "online + strict jump check": 71.5,
+   "online + strict + shape (affine)": 70.4,
+   "online + strict + shape (perspective)": 70.4
+  }
+ }
+}

@@ -1,0 +1,455 @@
+{
+ "videos": 250,
+ "source": "Colab T4, kubric_colab.ipynb with tf.random.set_seed(0), then analyze_kubric.py; copied from the notebook output, rounded to 3 decimals",
+ "summary": {
+  "model": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 90.137,
+   "occlusion_accuracy": 95.382
+  },
+  "constant velocity": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 89.498,
+   "occlusion_accuracy": 95.382
+  },
+  "neighbour motion": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 89.525,
+   "occlusion_accuracy": 95.382
+  },
+  "50/50 blend": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 89.718,
+   "occlusion_accuracy": 95.382
+  },
+  "matched neighbours": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 89.978,
+   "occlusion_accuracy": 95.382
+  },
+  "model + matched (average)": {
+   "average_jaccard": 82.329,
+   "average_pts_within_thresh": 90.048,
+   "occlusion_accuracy": 95.382
+  }
+ },
+ "hidden": {
+  "model": {
+   "1-2 frames": {
+    "median_px": [
+     1.65,
+     1.523,
+     1.799
+    ],
+    "delta_hidden": [
+     67.408,
+     65.959,
+     68.874
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     3.342,
+     2.918,
+     3.781
+    ],
+    "delta_hidden": [
+     54.491,
+     52.323,
+     56.664
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     5.744,
+     5.008,
+     6.781
+    ],
+    "delta_hidden": [
+     43.221,
+     40.256,
+     45.784
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     8.736,
+     7.268,
+     10.26
+    ],
+    "delta_hidden": [
+     34.245,
+     31.188,
+     37.571
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     3.658,
+     3.254,
+     4.156
+    ],
+    "delta_hidden": [
+     52.187,
+     49.937,
+     54.217
+    ],
+    "n": 154517
+   }
+  },
+  "constant velocity": {
+   "1-2 frames": {
+    "median_px": [
+     2.304,
+     2.083,
+     2.554
+    ],
+    "delta_hidden": [
+     60.436,
+     58.895,
+     62.061
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     5.982,
+     5.268,
+     6.813
+    ],
+    "delta_hidden": [
+     42.103,
+     40.032,
+     44.09
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     13.306,
+     11.645,
+     15.251
+    ],
+    "delta_hidden": [
+     26.436,
+     24.497,
+     28.534
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     26.34,
+     22.678,
+     30.251
+    ],
+    "delta_hidden": [
+     14.651,
+     12.756,
+     16.827
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     7.433,
+     6.661,
+     8.252
+    ],
+    "delta_hidden": [
+     39.116,
+     37.416,
+     41.016
+    ],
+    "n": 154517
+   }
+  },
+  "neighbour motion": {
+   "1-2 frames": {
+    "median_px": [
+     4.197,
+     3.716,
+     4.642
+    ],
+    "delta_hidden": [
+     49.931,
+     48.286,
+     51.768
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     10.939,
+     9.627,
+     12.039
+    ],
+    "delta_hidden": [
+     31.962,
+     30.295,
+     33.817
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     20.478,
+     17.756,
+     23.242
+    ],
+    "delta_hidden": [
+     21.724,
+     19.869,
+     23.618
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     31.8,
+     26.254,
+     36.972
+    ],
+    "delta_hidden": [
+     15.05,
+     13.412,
+     17.136
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     11.395,
+     10.102,
+     12.903
+    ],
+    "delta_hidden": [
+     31.937,
+     30.218,
+     33.86
+    ],
+    "n": 154517
+   }
+  },
+  "50/50 blend": {
+   "1-2 frames": {
+    "median_px": [
+     3.194,
+     2.904,
+     3.513
+    ],
+    "delta_hidden": [
+     55.974,
+     54.356,
+     57.579
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     7.331,
+     6.542,
+     8.206
+    ],
+    "delta_hidden": [
+     38.844,
+     36.713,
+     40.87
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     12.686,
+     11.075,
+     14.642
+    ],
+    "delta_hidden": [
+     28.204,
+     25.835,
+     30.429
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     19.085,
+     16.505,
+     22.382
+    ],
+    "delta_hidden": [
+     20.56,
+     18.326,
+     22.925
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     7.674,
+     6.865,
+     8.628
+    ],
+    "delta_hidden": [
+     38.253,
+     36.283,
+     40.245
+    ],
+    "n": 154517
+   }
+  },
+  "matched neighbours": {
+   "1-2 frames": {
+    "median_px": [
+     1.894,
+     1.757,
+     2.03
+    ],
+    "delta_hidden": [
+     65.24,
+     63.859,
+     66.625
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     4.133,
+     3.801,
+     4.539
+    ],
+    "delta_hidden": [
+     48.797,
+     46.943,
+     50.749
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     7.27,
+     6.579,
+     8.053
+    ],
+    "delta_hidden": [
+     35.639,
+     33.651,
+     37.722
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     11.056,
+     9.848,
+     12.517
+    ],
+    "delta_hidden": [
+     26.648,
+     24.359,
+     29.007
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     4.732,
+     4.304,
+     5.187
+    ],
+    "delta_hidden": [
+     46.736,
+     44.865,
+     48.694
+    ],
+    "n": 154517
+   }
+  },
+  "model + matched (average)": {
+   "1-2 frames": {
+    "median_px": [
+     1.74,
+     1.59,
+     1.88
+    ],
+    "delta_hidden": [
+     66.7,
+     null,
+     null
+    ],
+    "n": 45675
+   },
+   "3-5 frames": {
+    "median_px": [
+     3.67,
+     3.33,
+     4.03
+    ],
+    "delta_hidden": [
+     52.0,
+     null,
+     null
+    ],
+    "n": 43624
+   },
+   "6-10 frames": {
+    "median_px": [
+     6.39,
+     5.62,
+     7.33
+    ],
+    "delta_hidden": [
+     39.3,
+     null,
+     null
+    ],
+    "n": 41703
+   },
+   "over 10 frames": {
+    "median_px": [
+     9.65,
+     8.41,
+     11.23
+    ],
+    "delta_hidden": [
+     30.3,
+     null,
+     null
+    ],
+    "n": 23515
+   },
+   "all hidden frames": {
+    "median_px": [
+     4.13,
+     3.75,
+     4.58
+    ],
+    "delta_hidden": [
+     49.6,
+     null,
+     null
+    ],
+    "n": 154517
+   }
+  }
+ },
+ "visible_reference": {
+  "median_px": [
+   0.372,
+   0.356,
+   0.389
+  ],
+  "delta_hidden": [
+   90.453,
+   89.83,
+   91.134
+  ],
+  "n": 1237477
+ },
+ "hidden_frames_per_video": 618.068,
+ "note": "model + matched (average) copied from the printed table (2 decimals); its delta_hidden CI was not printed"
+}

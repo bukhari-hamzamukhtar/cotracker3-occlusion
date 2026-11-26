@@ -1,0 +1,374 @@
+{
+ "source": "Colab T4, long_video.py (RGB-Stacking: all 50 videos; RoboTAP: first 6 videos of each of the 5 splits); copied from the notebook output",
+ "memory": {
+  "60": {
+   "full": {
+    "seconds": 1.91,
+    "peak_gb": 6.69
+   },
+   "chunk-conf": {
+    "seconds": 1.53,
+    "peak_gb": 6.7
+   },
+   "online": {
+    "seconds": 2.6,
+    "peak_gb": 1.32
+   },
+   "chunk-naive": {
+    "seconds": 1.53,
+    "peak_gb": 6.7
+   }
+  },
+  "120": {
+   "full": {
+    "seconds": 2.64,
+    "peak_gb": 11.79
+   },
+   "chunk-conf": {
+    "seconds": 4.05,
+    "peak_gb": 6.74
+   },
+   "online": {
+    "seconds": 5.14,
+    "peak_gb": 1.35
+   },
+   "chunk-naive": {
+    "seconds": 4.05,
+    "peak_gb": 6.74
+   }
+  },
+  "250": {
+   "full": {
+    "seconds": null,
+    "peak_gb": "OOM"
+   },
+   "chunk-conf": {
+    "seconds": 8.96,
+    "peak_gb": 6.84
+   },
+   "online": {
+    "seconds": 11.67,
+    "peak_gb": 1.45
+   },
+   "chunk-naive": {
+    "seconds": 8.96,
+    "peak_gb": 6.84
+   }
+  },
+  "500": {
+   "full": {
+    "seconds": null,
+    "peak_gb": "OOM"
+   },
+   "chunk-conf": {
+    "seconds": 19.32,
+    "peak_gb": 7.02
+   },
+   "online": {
+    "seconds": 24.8,
+    "peak_gb": 1.64
+   },
+   "chunk-naive": {
+    "seconds": 19.32,
+    "peak_gb": 7.02
+   }
+  },
+  "750": {
+   "full": {
+    "seconds": null,
+    "peak_gb": "OOM"
+   },
+   "chunk-conf": {
+    "seconds": 32.14,
+    "peak_gb": 7.21
+   },
+   "online": {
+    "seconds": 38.3,
+    "peak_gb": 1.84
+   },
+   "chunk-naive": {
+    "seconds": 32.14,
+    "peak_gb": 7.21
+   }
+  },
+  "1000": {
+   "full": {
+    "seconds": null,
+    "peak_gb": "OOM"
+   },
+   "chunk-conf": {
+    "seconds": 42.52,
+    "peak_gb": 7.39
+   },
+   "online": {
+    "seconds": 51.39,
+    "peak_gb": 1.99
+   },
+   "chunk-naive": {
+    "seconds": 42.52,
+    "peak_gb": 7.39
+   }
+  }
+ },
+ "summary": {
+  "stacking": {
+   "videos": 50,
+   "frames_min_median_max": [
+    250,
+    250,
+    250
+   ],
+   "full_fits": 0,
+   "all_videos": {
+    "full": null,
+    "chunk-naive": {
+     "average_jaccard": 57.45,
+     "average_pts_within_thresh": 75.88,
+     "occlusion_accuracy": 85.74,
+     "n": 50
+    },
+    "chunk-conf": {
+     "average_jaccard": 60.89,
+     "average_pts_within_thresh": 78.43,
+     "occlusion_accuracy": 87.31,
+     "n": 50
+    },
+    "online": {
+     "average_jaccard": 69.9,
+     "average_pts_within_thresh": 82.86,
+     "occlusion_accuracy": 90.92,
+     "n": 50
+    },
+    "chunk-conf-120": {
+     "average_jaccard": 68.33,
+     "average_pts_within_thresh": 83.11,
+     "occlusion_accuracy": 90.26,
+     "n": 50
+    },
+    "chunk-anchor": {
+     "average_jaccard": 65.41,
+     "average_pts_within_thresh": 83.06,
+     "occlusion_accuracy": 87.73
+    },
+    "chunk-anchor-120": {
+     "average_jaccard": 68.6,
+     "average_pts_within_thresh": 84.03,
+     "occlusion_accuracy": 89.57
+    },
+    "chunk-oracle (uses ground truth)": {
+     "average_jaccard": 79.51,
+     "average_pts_within_thresh": 93.52,
+     "occlusion_accuracy": 89.04
+    },
+    "chunk-oracle-anchor (uses ground truth)": {
+     "average_jaccard": 67.85,
+     "average_pts_within_thresh": 84.97,
+     "occlusion_accuracy": 88.25
+    }
+   },
+   "conf_vs_naive": {
+    "conf_better": 44,
+    "n": 50,
+    "mean_gain_AJ": 3.44,
+    "median_gain_AJ": 3.4,
+    "sign_test_p": 3.243740565039843e-08
+   },
+   "chunk120_vs_chunk60": {
+    "chunk120_better": 49,
+    "n": 50
+   },
+   "anchor_vs_conf_paired_subset": {
+    "anchor_better": 40,
+    "n": 50,
+    "sign_test_p": 2.3861331676755526e-05,
+    "note": "full paired rerun, see long_hybrid_stacking.json"
+   },
+   "hybrid_and_template_variants_AJ": {
+    "chunk-conf": 60.89,
+    "chunk-anchor": 65.41,
+    "chunk-mix": 64.06,
+    "chunk-hybrid": 65.37,
+    "chunk-hybrid-mix": 65.76,
+    "chunk-hybrid-fresh": 64.53,
+    "chunk-hybrid-120": 68.31,
+    "online": 69.9
+   }
+  },
+  "robotap": {
+   "videos": 30,
+   "frames_min_median_max": [
+    53,
+    226,
+    1337
+   ],
+   "full_fits": 12,
+   "largest_that_fit": 166,
+   "smallest_out_of_memory": 215,
+   "all_videos": {
+    "full": {
+     "average_jaccard": 72.7,
+     "average_pts_within_thresh": 82.61,
+     "occlusion_accuracy": 94.99,
+     "n": 12
+    },
+    "chunk-naive": {
+     "average_jaccard": 45.18,
+     "average_pts_within_thresh": 63.09,
+     "occlusion_accuracy": 77.95,
+     "n": 30
+    },
+    "chunk-conf": {
+     "average_jaccard": 47.85,
+     "average_pts_within_thresh": 65.37,
+     "occlusion_accuracy": 79.46,
+     "n": 30
+    },
+    "online": {
+     "average_jaccard": 63.08,
+     "average_pts_within_thresh": 75.49,
+     "occlusion_accuracy": 91.46,
+     "n": 30
+    },
+    "chunk-conf-120": {
+     "average_jaccard": 53.28,
+     "average_pts_within_thresh": 69.3,
+     "occlusion_accuracy": 85.09,
+     "n": 30
+    },
+    "chunk-anchor": {
+     "average_jaccard": 54.26,
+     "average_pts_within_thresh": 73.56,
+     "occlusion_accuracy": 81.45
+    },
+    "chunk-anchor-120": {
+     "average_jaccard": 57.76,
+     "average_pts_within_thresh": 74.86,
+     "occlusion_accuracy": 86.01
+    },
+    "chunk-oracle (uses ground truth)": {
+     "average_jaccard": 67.74,
+     "average_pts_within_thresh": 87.99,
+     "occlusion_accuracy": 83.54
+    },
+    "chunk-oracle-anchor (uses ground truth)": {
+     "average_jaccard": 57.9,
+     "average_pts_within_thresh": 77.71,
+     "occlusion_accuracy": 82.28
+    }
+   },
+   "videos_where_full_fits": {
+    "full": {
+     "average_jaccard": 72.7,
+     "average_pts_within_thresh": 82.61,
+     "occlusion_accuracy": 94.99
+    },
+    "chunk-naive": {
+     "average_jaccard": 63.63,
+     "average_pts_within_thresh": 78.8,
+     "occlusion_accuracy": 86.35
+    },
+    "chunk-conf": {
+     "average_jaccard": 65.68,
+     "average_pts_within_thresh": 79.98,
+     "occlusion_accuracy": 88.31
+    },
+    "online": {
+     "average_jaccard": 71.96,
+     "average_pts_within_thresh": 82.43,
+     "occlusion_accuracy": 94.24
+    },
+    "chunk-conf-120": {
+     "average_jaccard": 71.36
+    }
+   },
+   "by_length_AJ": [
+    {
+     "frames": "up to 120",
+     "n": 4,
+     "full": 86.0,
+     "chunk-naive": 85.4,
+     "chunk-conf": 85.7,
+     "online": 85.0,
+     "chunk-conf-120": 86.03,
+     "chunk-anchor": 85.17,
+     "chunk-anchor-120": 86.03,
+     "chunk-oracle (ground truth)": 87.55
+    },
+    {
+     "frames": "121-300",
+     "n": 19,
+     "full (8 that fit)": 66.0,
+     "chunk-naive": 45.8,
+     "chunk-conf": 49.2,
+     "online": 60.3,
+     "chunk-conf-120": 54.45,
+     "chunk-anchor": 50.41,
+     "chunk-anchor-120": 54.49,
+     "chunk-oracle (ground truth)": 63.35
+    },
+    {
+     "frames": "over 300",
+     "n": 7,
+     "full": null,
+     "chunk-naive": 20.5,
+     "chunk-conf": 22.5,
+     "online": 58.2,
+     "chunk-conf-120": 31.43,
+     "chunk-anchor": 47.04,
+     "chunk-anchor-120": 50.53,
+     "chunk-oracle (ground truth)": 68.4
+    }
+   ],
+   "conf_vs_naive": {
+    "conf_better": 23,
+    "n": 30,
+    "mean_gain_AJ": 2.67,
+    "median_gain_AJ": 1.4,
+    "sign_test_p": 0.005222879350185394
+   },
+   "chunk120_vs_chunk60": {
+    "chunk120_better": 26,
+    "n": 30
+   }
+  },
+  "online_better_than_chunk_conf": "73 of 80 videos",
+  "davis (over 60 frames)": {
+   "videos": 16,
+   "frames_min_median_max": [
+    66,
+    80,
+    104
+   ],
+   "full_fits": 16,
+   "all_videos": {
+    "full": {
+     "average_jaccard": 62.4,
+     "average_pts_within_thresh": 74.99,
+     "occlusion_accuracy": 90.08
+    },
+    "chunk-naive": {
+     "average_jaccard": 57.61,
+     "average_pts_within_thresh": 73.0,
+     "occlusion_accuracy": 87.0
+    },
+    "chunk-conf": {
+     "average_jaccard": 60.17,
+     "average_pts_within_thresh": 75.0,
+     "occlusion_accuracy": 88.61
+    },
+    "online": {
+     "average_jaccard": 62.31,
+     "average_pts_within_thresh": 75.41,
+     "occlusion_accuracy": 89.85
+    }
+   },
+   "conf_vs_naive": {
+    "conf_better": 9,
+    "n": 16,
+    "mean_gain_AJ": 2.56,
+    "sign_test_p": 0.803619384765625
+   }
+  }
+ },
+ "memory_note": "chunk-conf-120 peaks at about 11.8 GB (the full model at 120 frames); chunk-conf (60) at 6.7 to 7.4 GB"
+}
